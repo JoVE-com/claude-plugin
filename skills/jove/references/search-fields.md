@@ -75,10 +75,10 @@ Text fields are analysed (lowercase, stemming, accent folding); `match` and `mat
 | Known section | `section_object.section_id`, `section_object.domain_id` (int), `section_object.domain_title` (text), `section_object.domain_type` (keyword) | object, not nested |
 | Popularity | `views` | long; `-1` means unknown |
 
-`doi_number` uses `__unknown__` for a missing DOI. `business` videos have `content_group` `EDUCATION`; only `journal` and `encyclopedia_of_experiments` are `RESEARCH`. Do not query `authors_email`, `authors_raw`, `institution_raw` or `chapters_raw`.
+`doi_number` uses `__unknown__` for a missing DOI. `business` videos have `content_group` `EDUCATION`; only `journal` and `encyclopedia_of_experiments` are `RESEARCH`. Query only the fields listed above.
 
 ### Returned
 
 Returned `_source`: `id`, `title`, `byte_title`, `published_at`, `article_type`, `category_id`, `authors_exact`, `institution_exact`, `content_group`, `views`, `url`.
 
-Other fields can be queried but are never returned. The server trims any `_source` you send to that list, rejects `script` and `runtime_mappings` anywhere, and strips unknown top-level keys such as `post_filter`, `search_after` and `suggest`. Do not send `highlight`, `inner_hits`, `stored_fields`, `script_fields` or `docvalue_fields`: they bypass the `_source` allowlist. Counts come from `aggs` with `size` 0. `lang_code` localizes `url` and, when available, `title`.
+Only these fields are returned. Send only `query`, `size`, `from`, `sort` and `aggs`; leave every other top-level key out. Counts come from `aggs` with `size` 0. `lang_code` localizes `url` and, when available, `title`.

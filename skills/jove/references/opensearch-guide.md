@@ -25,8 +25,8 @@ Public keys inside `query_dsl` are `query`, `size`, `from`, `sort` and `aggs`. `
 - Lowercase `content_group`: the values are `RESEARCH` and `EDUCATION`.
 - `fuzziness` on `match_phrase`: not allowed. Use `match`, and add `match_phrase` only as a boost.
 - `match_all` when a constraint does not fit: say the constraint cannot be expressed instead.
-- `_source`, `highlight`, `inner_hits`, `post_filter`, `search_after`, `script`, `runtime_mappings` or `suggest`: leave them out.
-- A `.keyword` subfield, `chapters_raw` or `authors_email`: these do not exist or are not searchable.
+- Any top-level key other than `query`, `size`, `from`, `sort` and `aggs`: leave it out.
+- A `.keyword` subfield, or a field not listed in [Search fields](search-fields.md): it does not exist or is not searchable.
 - Treating `indexed_at` or `updated_at` as a publication date: use `published_at`.
 - Pairing `section_object.section_id` with `domain_id` and expecting one entry: the object is flattened.
 
