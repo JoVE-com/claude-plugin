@@ -1,0 +1,26 @@
+{
+  "name": "jove",
+  "version": "0.1.0",
+  "displayName": "JoVE",
+  "description": "Search and browse JoVE research and education videos, moments, chapters, and collections, look up Help Center guidance, and build JoVE playlists after signing in.",
+  "author": {
+    "name": "MyJoVE Corporation",
+    "url": "https://www.jove.com"
+  },
+  "homepage": "https://www.jove.com",
+  "license": "LicenseRef-Proprietary",
+  "icon": "./assets/jove-icon.svg",
+  "documentationUrl": "https://help.jove.com/hc/en-us/articles/56527991489172-Using-JoVE-with-Claude",
+  "support": "https://help.jove.com",
+  "privacyPolicy": "https://www.jove.com/about/policies",
+  "keywords": [
+    "jove",
+    "science",
+    "education",
+    "research",
+    "stem",
+    "research methods",
+    "laboratory techniques",
+    "science videos"
+  ]
+}
