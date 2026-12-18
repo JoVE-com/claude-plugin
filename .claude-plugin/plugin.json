@@ -1,6 +1,6 @@
 {
   "name": "jove",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "displayName": "JoVE",
   "description": "Search and browse JoVE research and education videos, moments, chapters, and collections, look up Help Center guidance, and build JoVE playlists after signing in.",
   "author": {
@@ -11,8 +11,9 @@
   "license": "LicenseRef-Proprietary",
   "icon": "./assets/jove-icon.svg",
   "documentationUrl": "https://help.jove.com/hc/en-us/articles/56527991489172-Using-JoVE-with-Claude",
-  "support": "https://help.jove.com",
-  "privacyPolicy": "https://www.jove.com/about/policies",
+  "supportUrl": "https://help.jove.com",
+  "privacyPolicyUrl": "https://www.jove.com/about/policies",
+  "termsOfServiceUrl": "https://www.jove.com/about/policies#step-2",
   "keywords": [
     "jove",
     "science",
